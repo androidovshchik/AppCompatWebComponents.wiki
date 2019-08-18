@@ -31,6 +31,10 @@ splits {
 **Min api 14** for lite version
 
 **Min api 16** for core and shared versions
+
+Shared version also requires one danger permission
+
+`<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />`
 ### ABIs
 - armeabi-v7a
 - arm64-v8a
@@ -48,6 +52,7 @@ libs
 │   ├── 67590985f8091aeb6be37ef388b564a3 libxwalkcore.so
 └── └── 8b51cf73730e16d6071cbd1189c37d10 libxwalkdummy.so
 ```
+You can verify md5 sums
 
 ## Gecko
 
