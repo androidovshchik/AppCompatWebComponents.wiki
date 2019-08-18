@@ -1,8 +1,7 @@
 ## Usage
 In xml
 ```
-<?xml version="1.0" encoding="utf-8"?>
-<androidovshchik.webcomponents.AppCompatWebView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidovshchik.webcomponents.AppCompatWebView
     android:id="@+id/webView"
     android:layout_width="match_parent"
     android:layout_height="match_parent"/>
@@ -38,7 +37,7 @@ splits {
 - x86
 - x86_64
 
-**Lite version doesn't support 64-bit architecture**
+**Lite version doesn't support 64-bit architecture!**
 ## Gecko
 
 ### Requires
